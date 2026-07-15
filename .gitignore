@@ -1,0 +1,6 @@
+*.pt
+*.pkl
+*.csv
+.venv/
+__pycache__/
+*.pyc
