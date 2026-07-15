@@ -1,0 +1,30 @@
+{
+  "train_losses": [
+    4.346375322341919
+  ],
+  "val_losses": [
+    3.5326674938201905
+  ],
+  "best_val_loss": 3.5326674938201905,
+  "department_mapping": {
+    "Pothole / Road Damage": "Road Infrastructure",
+    "Street Light Failure": "Road Infrastructure",
+    "Water Supply Disruption": "Water & Sanitation",
+    "Water Leakage / Pipe Burst": "Water & Sanitation",
+    "Drainage Overflow / Flooding": "Water & Sanitation",
+    "Solid Waste / Garbage": "Sanitation",
+    "Public Toilet Condition": "Sanitation",
+    "Illegal Construction": "Civic Enforcement",
+    "Encroachment": "Civic Enforcement",
+    "Tree Fallen / Dangerous Tree": "Parks & Environment",
+    "Noise / Air Pollution": "Parks & Environment",
+    "Stray Animal Menace": "Public Health",
+    "Health / Epidemic": "Public Health"
+  },
+  "priority_mapping": {
+    "Low": 0,
+    "Medium": 1,
+    "High": 2,
+    "Critical": 3
+  }
+}
